@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node assemble.mjs",
+  "outputDirectory": "dist",
+  "installCommand": ""
+}
